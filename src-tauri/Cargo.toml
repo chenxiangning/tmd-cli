@@ -69,7 +69,7 @@ webpki-roots = "1.0"
 # relay agent URL 查询串编码(form_urlencoded;reqwest 传递依赖已在树内,显式声明直用,
 # 替代手搓 percent-encode 白名单表)。
 url = "2"
-rcgen = { version = "=0.14.10", default-features = false, features = ["aws_lc_rs", "pem"] }
+rcgen = { version = "=0.14.12", default-features = false, features = ["aws_lc_rs", "pem"] }
 tauri-plugin-notification = "2"
 # skill-hub 插件的包解压(纯 Rust;default-features 全关,仅开 deflate 所需
 # 最小 feature —— ClawHub/GitHub 式 zip 均 deflate 压缩,bzip2/zstd 等全家桶不要)。
